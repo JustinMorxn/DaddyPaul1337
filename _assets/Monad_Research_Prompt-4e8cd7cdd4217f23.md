@@ -1,0 +1,13 @@
+At any point in history, did any culture believe that demons, angels, or comparable beings “spoke” to people, and that this speaking was how all life and things came into being through what I’m calling a “universal source”?
+
+Is there art that depicts or was inspired by such a belief? I think I may have seen something like it painted on a church ceiling, but I don’t know what the scene was called or how to describe it. I want to understand the belief, find plausible artworks, and learn the words that would help me search for them.
+
+Treat “spoke,” “angels,” “demons,” and “universal source” as approximate wording. Consider traditions across different places and periods, and explain their own terms where the distinction matters. Keep open who or what the source is, who speaks, and what role the human listener plays.
+
+For each promising example, check what the evidence actually connects. Does speaking to or through a person bring anything into existence? Does speech create the world in one account while communication with people occurs elsewhere in the same tradition? Do the beings who create also speak to people? Does someone hear an explanation of creation? If speech is connected to a single birth or other event, explain the scale of the claim. Include other interpretations if the evidence points to them.
+
+For the strongest examples, identify who held the belief, where and when, and how we know. Give an exact passage reference, a direct source link, and a short quotation where useful. Explain who speaks, who hears, what comes into existence, and what the source says causes it. Distinguish the community’s own account from a report by an outsider or a later interpretation. Use reliable scholarship where the meaning, date, or attribution is uncertain. Flag sources you couldn’t inspect. If you find only partial matches, explain exactly which parts they support and what remains open.
+
+For the art, use my memory of a painted church ceiling as a clue. Check ceilings, vaults, and domes, and include other locations or media if they offer a strong lead. For each plausible work, give its title or scene name, location, approximate date, an image link, and a reliable description. Point out one or two details I might recognize. Explain what the scene is documented as depicting and which part of the suggested connection is your interpretation. Give exact search phrases I can copy.
+
+Lead with the clearest answer the evidence supports. Use plain language, keep the answer concise enough to follow, and make each important claim easy to verify.
